@@ -24,9 +24,9 @@ DOMAIN-WILDCARD,vip.ffzy-play*.com,DIRECT
 DOMAIN-SUFFIX,pairdrop.net
 
 ## Apple 设备的AppStore走国内直连，不影响国外iCloud账号的软件下载。 20260830
-DOMAIN-SUFFIX,itunes.apple.com
-DOMAIN-SUFFIX,mzstatic.com
-DOMAIN-SUFFIX,aaplimg.com
-DOMAIN-SUFFIX,cdn-apple.com
-DOMAIN-SUFFIX,apple.com
-DOMAIN-SUFFIX,icloud.com
+## DOMAIN-SUFFIX,itunes.apple.com
+## DOMAIN-SUFFIX,mzstatic.com
+## DOMAIN-SUFFIX,aaplimg.com
+## DOMAIN-SUFFIX,cdn-apple.com
+## DOMAIN-SUFFIX,apple.com
+## DOMAIN-SUFFIX,icloud.com
